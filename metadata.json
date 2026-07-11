@@ -1,0 +1,6 @@
+{
+  "name": "FREE FIRE SUMMONERS",
+  "description": "A cinematic, fully playable 3v3 strategic card-battler RPG. Features an extensive original characters collection, interactive tactical combat, gacha invocation system, campaign stages, item shop, daily missions, player profile, and a fully functional real-time Admin Panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
